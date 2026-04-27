@@ -1,0 +1,88 @@
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', system-ui, sans-serif;
+    background-color: #0b0e14;
+    color: #e0e0e0;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+.header {
+    text-align: center;
+    padding: 60px 20px;
+    background: linear-gradient(to bottom, #161b22, #0b0e14);
+    border-bottom: 2px solid #30363d;
+}
+
+.header h1 {
+    margin: 0;
+    font-size: 2.5rem;
+    color: #58a6ff;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+}
+
+.grid-container {
+    flex: 1;
+    max-width: 1200px;
+    margin: 40px auto;
+    padding: 0 20px;
+    display: grid;
+    /* This creates 3 columns on desktop, 2 on tablets, and 1 on mobile */
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 25px;
+}
+
+/* Card Styling */
+.card {
+    background: #161b22;
+    border: 1px solid #30363d;
+    border-radius: 12px;
+    padding: 15px;
+    text-align: center;
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    position: relative;
+    overflow: hidden;
+}
+
+.card span {
+    display: block;
+    margin-bottom: 12px;
+    font-weight: 600;
+    color: #8b949e;
+}
+
+.card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover; /* Keeps images from stretching */
+    border-radius: 8px;
+    filter: grayscale(40%);
+    transition: filter 0.3s;
+}
+
+/* Hover States */
+.card:hover {
+    transform: translateY(-10px);
+    border-color: #58a6ff;
+    box-shadow: 0 10px 20px rgba(88, 166, 255, 0.15);
+}
+
+.card:hover img {
+    filter: grayscale(0%);
+}
+
+.footer {
+    background: #161b22;
+    padding: 30px;
+    text-align: center;
+    font-size: 0.9rem;
+    color: #8b949e;
+}
+
+.footer a {
+    color: #58a6ff;
+    text-decoration: none;
+}
